@@ -1,0 +1,19 @@
+
+---
+
+## Paso 7: `requirements.txt`
+
+Crea este archivo:
+
+```txt
+pandas
+numpy
+openpyxl
+pyodbc
+sqlalchemy
+matplotlib
+scikit-learn
+statsmodels
+jupyter
+pytest
+python-dotenv
