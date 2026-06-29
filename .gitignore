@@ -9,13 +9,17 @@ venv/
 .ipynb_checkpoints/
 
 # Data
-data/raw/*
-data/processed/*
-data/final/*
+data/raw/**
+data/processed/**
+data/final/**
 
-# Mantener estructura de carpetas
-!data/raw/.gitkeep
+# Mantener estructura de carpetas con .gitkeep
+!data/raw/
+!data/raw/**/
+!data/raw/**/.gitkeep
+!data/processed/
 !data/processed/.gitkeep
+!data/final/
 !data/final/.gitkeep
 
 # Power BI
