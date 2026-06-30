@@ -41,5 +41,16 @@ Las fuentes principales serán:
 
 Instalar dependencias:
 
-```bash
 pip install -r requirements.txt
+
+Ejecutar pruebas:
+
+python -m pytest
+
+## Convenciones
+
+- Usar nombres de archivos en minúsculas.
+- Usar snake_case en Python.
+- Usar nombres claros para columnas.
+- Normalizar fechas, regiones y productos antes de cargar datos a SQL Server.
+- Evitar subir datos pesados o sensibles al repositorio.
